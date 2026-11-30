@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#030713">
+  <title>VOID RUNNER // NEON TUNNEL</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game"></canvas>
+    <div class="vignette"></div>
+    <header class="hud">
+      <div><span class="label">VELOCITY</span><strong id="speed">0000</strong><small>KM/H</small></div>
+      <div class="right"><span class="label">GATES</span><strong id="gates">x01</strong></div>
+    </header>
+    <div class="bottom-hud">
+      <span>VOID RUNNER <i> // </i> SECTOR 07</span>
+      <span id="score">DISTANCE 000000</span>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="eyebrow">NEURAL LINK ESTABLISHED</div>
+      <h1>VOID<span>RUNNER</span></h1>
+      <p>ENTER THE TUNNEL. DEFY THE VOID.</p>
+      <button id="start">START RACE</button>
+      <div class="help">A / D OR ← / → TO STEER <b>·</b> SPACE TO BOOST</div>
+    </div>
+    <button id="mute" aria-label="Mute music">♫ <span>MUSIC ON</span></button>
+    <div id="mobile-controls"><button id="left">◀</button><button id="boost">BOOST</button><button id="right">▶</button></div>
+    <div id="gameover" class="overlay hidden">
+      <div class="eyebrow">SIGNAL LOST</div><h1>RUN <span>ENDED</span></h1>
+      <p id="final-score">DISTANCE 000000</p>
+      <button id="restart">RE-ENTER THE VOID</button>
+    </div>
+  </div>
+  <audio id="bgm" src="./bgm.m4a" loop preload="auto"></audio>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

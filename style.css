@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@500;600;700&display=swap');
+:root{color-scheme:dark;--cyan:#4df7ff;--pink:#ff3abf;--blue:#087bff}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#020611;color:#eaffff;font-family:Rajdhani,Arial,sans-serif}
+#game-wrap{position:relative;width:100%;height:100%;background:radial-gradient(ellipse at center,#09244a 0,#030917 55%,#01030a 100%);overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.vignette{pointer-events:none;position:absolute;inset:0;background:radial-gradient(ellipse,transparent 35%,rgba(0,2,12,.24) 72%,rgba(0,0,0,.8) 120%);box-shadow:inset 0 0 110px #000}
+.hud{position:absolute;top:4.5%;left:5%;right:5%;display:flex;justify-content:space-between;align-items:flex-start;text-shadow:0 0 16px #25dfff}
+.hud>div{display:flex;flex-direction:column}.hud .right{text-align:right}.label{font:700 11px Orbitron;letter-spacing:3px;color:#67efff;opacity:.8}
+.hud strong{font:900 clamp(28px,6vw,48px) Orbitron;line-height:1.15}.hud small{font:700 10px Orbitron;letter-spacing:2px;color:#75caff}.right strong{color:#ff55c9;text-shadow:0 0 18px #ff20bb}
+.bottom-hud{position:absolute;bottom:4%;left:5%;right:5%;display:flex;justify-content:space-between;font:700 10px Orbitron;letter-spacing:2px;color:#9cefff;text-shadow:0 0 12px #00cfff}.bottom-hud i{color:#ff43c4;font-style:normal}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse,rgba(3,14,35,.35),rgba(0,2,10,.82));transition:opacity .5s}
+.overlay.hidden{opacity:0;pointer-events:none}
+.eyebrow{font:700 10px Orbitron;letter-spacing:4px;color:#64efff;text-shadow:0 0 15px #00dfff}
+h1{font:900 clamp(42px,10vw,88px) Orbitron;letter-spacing:-4px;margin:12px 0;color:#efffff;text-shadow:0 0 10px #fff,0 0 32px #00d9ff,0 0 70px #087bff}
+h1 span{color:#ff51c9;text-shadow:0 0 12px #ff31bb,0 0 48px #d000ff}
+.overlay p{font:600 12px Orbitron;letter-spacing:3px;color:#9edfff;margin:0 0 32px}
+button{font-family:Orbitron;cursor:pointer;color:#eaffff;border:1px solid #5cf6ff;background:linear-gradient(110deg,rgba(0,190,255,.2),rgba(255,0,190,.16));box-shadow:0 0 20px #00bfff,inset 0 0 20px rgba(0,210,255,.15);padding:15px 34px;letter-spacing:3px;font-weight:700;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:.2s}
+button:hover{background:rgba(0,220,255,.35);transform:scale(1.04)}
+.help{font:600 9px Orbitron;letter-spacing:2px;color:#7e9fb8;margin-top:24px}
+#mute{position:absolute;right:4%;bottom:10%;padding:10px 13px;font-size:12px;letter-spacing:1px;clip-path:none;border-radius:3px;background:rgba(0,12,30,.7)}
+#mute span{font-size:9px}
+#mobile-controls{display:none;position:absolute;bottom:13%;left:0;right:0;justify-content:space-between;padding:0 7%;pointer-events:none}
+#mobile-controls button{pointer-events:auto;padding:16px 20px;clip-path:none;border-radius:50%;background:rgba(0,30,55,.55)}
+#mobile-controls #boost{border-radius:4px;padding:13px 18px;color:#ff83d7;border-color:#ff54c8}
+@media(max-width:700px){.help{font-size:8px;letter-spacing:1px}.bottom-hud{font-size:8px;letter-spacing:1px}#mobile-controls{display:flex}#mute{bottom:23%}.hud{top:3%}}
